@@ -26,3 +26,47 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+""""
+comandos esenciales de Git 
+git init
+git clone
+git status
+git add
+git add .
+git commit
+git commit -m
+git push
+git pull
+git fetch
+git branch
+git checkout
+git checkout -b
+git merge
+git rebase
+git log
+git log --oneline
+git diff
+git reset
+git reset --hard
+git stash
+git stash pop
+git remote -v
+git remote add origin
+git rm
+git mv
+git tag
+git show
+git config
+git config --list
+git restore
+git cherry-pick
+git blame
+git reflog
+git clean
+git switch
+git switch -c
+git pull origin main
+git push origin main
+git --version
+"""
